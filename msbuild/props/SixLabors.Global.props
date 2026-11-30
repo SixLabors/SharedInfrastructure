@@ -69,7 +69,6 @@
     <NeutralLanguage>en</NeutralLanguage>
     <OverwriteReadOnlyFiles>true</OverwriteReadOnlyFiles>
     <DebugType>portable</DebugType>
-    <DebugType Condition="'$(IsCodeCoverage)'=='true'">full</DebugType>
     <NullableContextOptions>disable</NullableContextOptions>
     <SuppressNETCoreSdkPreviewMessage>true</SuppressNETCoreSdkPreviewMessage>
     <CheckEolTargetFramework>false</CheckEolTargetFramework>
