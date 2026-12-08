@@ -22,7 +22,7 @@
 
   <!-- Package references and additional files which are consumed by test projects -->
   <ItemGroup Condition="'$(IsTestProject)' == 'true'">
-    <PackageReference Include="xunit.v3" Version="4.0.0" IsImplicitlyDefined="true" />
+    <PackageReference Include="xunit.v3" Version="4.0.4" IsImplicitlyDefined="true" />
 
     <PackageReference Include="coverlet.collector"
                       Version="10.0.1"
